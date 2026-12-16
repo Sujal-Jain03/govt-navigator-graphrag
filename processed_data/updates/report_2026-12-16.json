@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-16",
+  "dry_run": false,
+  "downloaded": [],
+  "would_download": [],
+  "skipped": [],
+  "errors": [
+    {
+      "source": "ibps_po",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "ibps_clerk",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "sbi_po",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "rbi_grade_b",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "ssc_cgl",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "ssc_chsl",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "upsc_cse",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "rrb_ntpc",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "sbi_clerk",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "rbi_assistant",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "nabard",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "sebi",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "lic",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "india_post",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    },
+    {
+      "source": "fci",
+      "stage": "discover",
+      "error": "Tavily 401: {\"detail\":{\"error\":\"Unauthorized: missing or invalid API key.\"}}"
+    }
+  ],
+  "local_new": [],
+  "expiry": [
+    {
+      "exam": "Civil Services Examination",
+      "last_date": "2026-02-24",
+      "status": "expired",
+      "days_left": -295
+    },
+    {
+      "exam": "IBPS Clerk (CSA)",
+      "last_date": "2026-08-21",
+      "status": "expired",
+      "days_left": -117
+    },
+    {
+      "exam": "IBPS PO",
+      "last_date": "2026-08-07",
+      "status": "expired",
+      "days_left": -131
+    },
+    {
+      "exam": "Indian Forest Service Examination",
+      "last_date": null,
+      "status": "unknown",
+      "days_left": null
+    },
+    {
+      "exam": "RBI Grade B",
+      "last_date": "2026-06-05",
+      "status": "expired",
+      "days_left": -194
+    },
+    {
+      "exam": "RRB NTPC",
+      "last_date": "2026-11-18",
+      "status": "expired",
+      "days_left": -28
+    },
+    {
+      "exam": "SBI PO",
+      "last_date": "2026-07-08",
+      "status": "expired",
+      "days_left": -161
+    },
+    {
+      "exam": "SSC CGL",
+      "last_date": "2027-06-22",
+      "status": "live",
+      "days_left": 188
+    },
+    {
+      "exam": "SSC CHSL",
+      "last_date": "2026-10-07",
+      "status": "expired",
+      "days_left": -70
+    }
+  ]
+}
