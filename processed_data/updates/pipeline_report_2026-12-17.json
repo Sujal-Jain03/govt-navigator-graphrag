@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-17",
+  "dry_run": false,
+  "ok": true,
+  "stages": {
+    "update": {
+      "downloaded": 0,
+      "would_download": 0,
+      "skipped": 0,
+      "errors": 15,
+      "local_new": []
+    },
+    "ingest": {
+      "ingested": 0,
+      "skipped": 9,
+      "new_stems": []
+    },
+    "extract": {
+      "done": 0,
+      "failed": 0,
+      "skipped": 1184,
+      "orphans": 0
+    },
+    "graph": {
+      "skipped": "nothing changed"
+    },
+    "index": {
+      "skipped": "nothing changed"
+    }
+  },
+  "changed": false,
+  "rebuild": null
+}
